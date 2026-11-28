@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leo Arévalo — Home</title>
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+
+body{margin:0;background:#FFFFFF}h1,h2,h3,blockquote,strong,button,.gt,.btn-flow,.sora{font-family:'Sora',Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}
+a{color:#311CC6}a:hover{color:#1F108A}button{font-family:inherit;cursor:pointer}
+.gt{background:linear-gradient(100deg,#311CC6 0%,#17CEFF 50%,#311CC6 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:gflow 6s ease-in-out infinite}
+.bg-flow{animation:gflow 6s ease-in-out infinite}@keyframes gflow{0%,100%{background-position:0% center}50%{background-position:100% center}}
+.js .rv{opacity:0;filter:blur(8px);transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0ms),filter .9s ease var(--d,0ms),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.js .rv.in{opacity:1;filter:blur(0);transform:none}
+.rise{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}@keyframes rise{from{opacity:0;filter:blur(10px);transform:translateY(24px)}to{opacity:1;filter:blur(0);transform:none}}
+.floaty{animation:floaty 6s ease-in-out infinite}@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.beat{animation:beat 2.4s ease-in-out infinite;transform-origin:center}@keyframes beat{0%,36%,100%{transform:scale(1)}7%{transform:scale(1.035)}15%{transform:scale(1.006)}22%{transform:scale(1.02)}}
+.glow{animation:glow 2.4s ease-in-out infinite}@keyframes glow{0%,36%,100%{opacity:.55;transform:scale(1)}7%{opacity:1;transform:scale(1.08)}22%{opacity:.85;transform:scale(1.04)}}
+.spin{animation:spin 40s linear infinite;transform-origin:center}.spin-r{animation:spin 60s linear infinite reverse;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.drift{animation:drift 14s ease-in-out infinite}@keyframes drift{50%{transform:translate(4%,-4%) scale(1.08)}}
+.ping{animation:ping 2.2s cubic-bezier(0,0,.2,1) infinite}@keyframes ping{0%{opacity:.55;transform:scale(1)}80%,100%{opacity:0;transform:scale(3.2)}}
+.mq{animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.card-h{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}.card-h:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(49,28,198,.45)}
+.btn-flow{background:linear-gradient(90deg,#171717,#311CC6,#171717);background-size:200% auto;transition:background-position .6s ease}.btn-flow:hover{background-position:100% center;color:#FFFFFF}
+@media (max-width:900px){.ipad-wrap{margin:0 auto !important;max-width:340px !important}}.navlink{color:var(--ink);text-decoration:none}.navlink:hover{color:#311CC6}.chip{transition:all .2s ease}.chip:hover{background:#17CEFF;border-color:#17CEFF;color:#171717}.faq-q:hover span:last-child{background:var(--ink) !important;color:var(--surface) !important}
+@media (max-width:980px){.navlinks{display:none !important}.hero-h1{font-size:52px !important}.h2b{font-size:38px !important}.ink-p{font-size:28px !important}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important}.js .rv{opacity:1;filter:none;transform:none}}
+.theme-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;transition:transform .4s cubic-bezier(.2,.7,.2,1)}.theme-btn:hover{transform:rotate(20deg)}.theme-btn .i-sun{display:none}.dk .theme-btn .i-sun{display:block}.dk .theme-btn .i-moon{display:none}
+#inicio{--ink:#171717;--ink2:#42475B;--ink3:#D5D7DD;--surface:#FFFFFF;--soft:#F5F6F7;--soft2:#EEEFF1;--tint:#F1F0FC;--line:#E6E7EA;--glass:rgba(255,255,255,.72);--dark:#171717;transition:background-color .4s ease,color .4s ease}
+#inicio.dk{--ink:#F2F3F5;--ink2:#A9ADBA;--ink3:#3A3A42;--surface:#17171B;--soft:#121216;--soft2:#26262C;--tint:#1B1830;--line:rgba(255,255,255,.12);--glass:rgba(22,22,26,.72);--dark:#1D1D23}
+.dk img[style*="filter: brightness(0)"]{filter:brightness(0) invert(1) !important}
+.dk input{background:var(--surface);color:var(--ink)}
+.dk .ig-node circle{fill:#17171B;stroke:rgba(255,255,255,.12)}.dk .ig-node text{fill:#F2F3F5}.dk .ig-orbit{stroke:rgba(255,255,255,.2)}
+.dk svg [stroke="#E6E7EA"],.dk svg [stroke="#D5D7DD"],.dk svg [stroke="#ECECEC"],.dk svg [stroke="#EEEFF1"]{stroke:rgba(255,255,255,.14)}
+.mnav-btn{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);align-items:center;justify-content:center;padding:0;cursor:pointer}
+.mnav-panel{display:none;position:absolute;left:16px;right:16px;top:76px;flex-direction:column;gap:4px;padding:16px;border-radius:24px;background:var(--surface);box-shadow:0 0 0 1px var(--line),0 30px 60px -30px rgba(23,23,23,.5)}
+.mnav-open .mnav-panel{display:flex}
+.mnav-panel a.ml{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 8px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-family:Sora,Arial,sans-serif;font-size:17px}
+@media (max-width:980px){.mnav-btn{display:inline-flex}}
+@media (max-width:640px){.nav-ctas{display:none !important}.lg-txt{display:none}.nav-login{padding:0 !important;width:44px;justify-content:center}
+.hero-h1{font-size:40px !important}.h2b{font-size:32px !important}.ink-p{font-size:24px !important}
+[style*="padding: 120px 0"]{padding-top:72px !important;padding-bottom:72px !important}
+[style*="padding: 0 32px"]{padding-left:20px !important;padding-right:20px !important}
+[style*="padding: 72px 56px"],[style*="padding: 64px;"],[style*="padding: 48px;"]{padding:32px 22px !important}
+[style*="font-size: 64px"],[style*="font-size: 68px"]{font-size:40px !important}[style*="font-size: 200px"]{font-size:120px !important}
+[style*="padding: 0 64px 28px 0"]{padding-right:0 !important}[style*="padding: 0 0 36px 84px"]{padding-left:0 !important}
+[style*="grid-template-columns:64px"]{grid-template-columns:28px minmax(0,1fr) 44px !important;gap:12px !important}
+[style*="width:92px;height:92px"]{width:70px !important;height:70px !important;margin:11px}}
+@media (max-width:640px){.ft-sitio{display:none !important}footer{text-align:center}footer [style*="flex-direction: column"]{align-items:center}footer img{align-self:center !important}footer span{margin-left:auto;margin-right:auto}footer [style*="justify-content: space-between"]{justify-content:center !important}}
+
+</style>
+<style>[v-cloak]{display:none}</style>
+</head>
+<body>
+<div id="app" v-cloak></div>
+<script type="text/x-template" id="tpl"><div id="inicio" style="font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--surface); width: 100%; overflow-x: clip">
+
+
+<header style="position: sticky; top: 16px; z-index: 40; padding: 0 16px">
+<div style="max-width: 1180px; margin: 0 auto; height: 64px; padding: 0 10px 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-radius: 999px; background: var(--glass); backdrop-filter: blur(22px) saturate(1.75); -webkit-backdrop-filter: blur(22px) saturate(1.75); box-shadow: inset 0 1px 0 rgba(255,255,255,.95), 0 0 0 1px rgba(23,23,23,.05), 0 22px 50px -22px rgba(23,23,23,.25)">
+<a href="#inicio" aria-label="Leo Arévalo, inicio" style="display: flex; align-items: center"><img src="assets/img/logo-blanco.png" alt="Leo Arévalo" style="height: 26px; width: auto; display: block; filter: brightness(0)"></a>
+<nav class="navlinks" aria-label="Principal" style="display: flex; gap: 26px; font-size: 14px; font-weight: 500">
+<a class="navlink" href="#inicio" style="font-weight: 600">Inicio</a>
+<a class="navlink" href="sobre-mi.html">Sobre mí</a>
+<a class="navlink" href="servicios.html">Servicios</a>
+<a class="navlink" href="https://outlierswellness.substack.com/">Blog</a>
+</nav>
+<div class="nav-ctas" style="display: flex; align-items: center; gap: 8px; font-family: 'Sora', Arial, sans-serif">
+<a href="#guia" style="font-family: 'Sora', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #311CC6; text-decoration: none; padding: 0 12px; min-height: 44px; display: flex; align-items: center">Guía gratuita</a>
+<a class="btn-flow" href="#primera-lectura" style="color: #FFFFFF; text-decoration: none; border-radius: 999px; height: 44px; padding: 0 20px; display: flex; align-items: center; font-size: 14px; font-weight: 600">Agenda tu valoración</a>
+</div>
+<div class="nav-end" style="display: flex; align-items: center; gap: 8px">
+<a class="navlink nav-login" href="#login" style="font-family: 'Sora', Arial, sans-serif; height: 44px; padding: 0 14px; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg><span class="lg-txt">Login</span></a>
+<button type="button" class="theme-btn theme-nav" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro"><svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"></path></svg><svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+<button type="button" class="mnav-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav-panel"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+</div>
+</div>
+<div class="mnav-panel" id="mnav-panel">
+<a class="ml" href="#inicio">Inicio<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="ml" href="sobre-mi.html">Sobre mí<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="ml" href="servicios.html">Servicios<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="ml" href="https://outlierswellness.substack.com/">Blog<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 12px">
+<a href="#guia" style="font-family: 'Sora', Arial, sans-serif; min-height: 50px; border-radius: 999px; border: 1px solid var(--line); color: #311CC6; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 15px; font-weight: 600">Obtén guía gratuita</a>
+<a class="btn-flow" href="#primera-lectura" style="font-family: 'Sora', Arial, sans-serif; min-height: 50px; border-radius: 999px; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 15px; font-weight: 600">Agenda tu valoración</a>
+</div>
+</div>
+</header>
+
+<section id="hero" style="position: relative; margin-top: -64px; padding: 168px 0 96px; min-height: 860px; display: flex; align-items: center">
+<div aria-hidden="true" class="drift" style="position: absolute; right: -6%; top: 6%; width: 720px; height: 720px; border-radius: 50%; background: radial-gradient(closest-side, rgba(23,206,255,.20), rgba(49,28,198,.08) 60%, rgba(255,255,255,0)); pointer-events: none"></div>
+<div style="position: relative; max-width: 1200px; width: 100%; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div class="rise" style="display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px 6px 10px; font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .06em; color: var(--ink2)">
+<span style="position: relative; width: 8px; height: 8px; display: block"><span class="ping" style="position: absolute; inset: 0; border-radius: 50%; background: #17CEFF"></span><span style="position: absolute; inset: 0; border-radius: 50%; background: #17CEFF"></span></span>INGENIERÍA DEL BIENESTAR</div>
+<h1 class="hero-h1 rise" style="margin: 0; font-size: 76px; line-height: 1.02; font-weight: 400; letter-spacing: -0.035em; animation-delay: .12s">La longevidad <span class="gt" style="font-weight: 600">se diseña.</span></h1>
+<p class="rise" style="font-family: 'Sora', Arial, sans-serif; margin: 0; max-width: 520px; font-size: 20px; line-height: 1.55; color: var(--ink2); animation-delay: .28s">Tu cuerpo te da los datos. Con ciencia, tecnología y metodología, te ayudo a leerlos y a construir tu manual de usuario.</p>
+<div class="rise" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; animation-delay: .42s">
+<a class="btn-flow" href="#primera-lectura" style="font-family: 'Sora', Arial, sans-serif; color: #FFFFFF; text-decoration: none; border-radius: 999px; height: 54px; padding: 0 28px; display: inline-flex; align-items: center; font-size: 16px; font-weight: 600">Agenda tu valoración gratis</a>
+<a href="#metodo" style="font-family: 'Sora', Arial, sans-serif; color: var(--ink); text-decoration: none; height: 54px; padding: 0 12px; display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 600">Cómo funciona <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+
+
+<div class="rise" style="position: relative; width: 100%; max-width: 540px; aspect-ratio: 1 / 1; justify-self: center; animation-delay: .3s">
+<div aria-hidden="true" class="glow" style="position: absolute; inset: 14%; border-radius: 50%; background: radial-gradient(closest-side, rgba(49,28,198,.35), rgba(23,206,255,.18) 55%, rgba(255,255,255,0)); filter: blur(18px)"></div>
+<svg viewBox="0 0 500 500" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible">
+<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#311CC6"></stop><stop offset="1" stop-color="#17CEFF"></stop></linearGradient></defs>
+<g class="spin-r"><circle cx="250" cy="250" r="232" fill="none" stroke="#E6E7EA" stroke-width="1" stroke-dasharray="2 8"></circle></g>
+<g class="spin"><circle cx="250" cy="250" r="190" fill="none" stroke="url(#hg)" stroke-width="2" stroke-dasharray="120 40 8 40" opacity=".7"></circle><circle cx="440" cy="250" r="6" fill="#17CEFF"></circle><circle cx="60" cy="250" r="4" fill="#311CC6"></circle></g>
+<g class="spin-r"><circle cx="250" cy="250" r="146" fill="none" stroke="#D5D7DD" stroke-width="1"></circle><circle cx="250" cy="104" r="5" fill="#FCDD00"></circle></g>
+<g class="beat"><circle cx="250" cy="250" r="104" fill="url(#hg)"></circle></g>
+</svg>
+<div class="beat" style="position: absolute; left: 50%; top: 50%; width: 40%; margin-left: -20%; margin-top: -20%; aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #FFFFFF; text-align: center">
+<img src="assets/img/isotipo-blanco.png" alt="Leo Arévalo" style="width: 96px; height: auto; display: block">
+</div>
+<div class="floaty" style="position: absolute; left: -4%; top: 16%; background: var(--surface); border-radius: 18px; padding: 12px 16px; box-shadow: 0 0 0 1px rgba(23,23,23,.05), 0 24px 48px -24px rgba(23,23,23,.3); display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 11px; color: var(--ink2)">Glucosa en ayunas</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 20px; font-weight: 600">104 <span style="font-size: 12px; color: var(--ink2); font-weight: 400">mg/dL</span></span>
+<span style="font-size: 11px; font-weight: 600; color: #ED4B0C">Arriba del óptimo</span>
+</div>
+<div class="floaty" style="position: absolute; right: -2%; top: 58%; animation-delay: -2s; background: var(--surface); border-radius: 18px; padding: 12px 16px; box-shadow: 0 0 0 1px rgba(23,23,23,.05), 0 24px 48px -24px rgba(23,23,23,.3); display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 11px; color: var(--ink2)">HbA1c · 3 meses</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 20px; font-weight: 600">5.8 <span style="font-size: 12px; color: var(--ink2); font-weight: 400">%</span></span>
+<span style="font-size: 11px; font-weight: 600; color: #311CC6">Señal temprana</span>
+</div>
+<div class="floaty" style="position: absolute; right: -6%; top: 8%; animation-delay: -1s; background: var(--surface); border-radius: 18px; padding: 12px 16px; box-shadow: 0 0 0 1px rgba(23,23,23,.05), 0 24px 48px -24px rgba(23,23,23,.3); display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 11px; color: var(--ink2)">VO₂ máx</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 20px; font-weight: 600">46 <span style="font-size: 12px; color: var(--ink2); font-weight: 400">ml/kg/min</span></span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 11px; font-weight: 600; color: #311CC6">Arriba del promedio</span>
+</div>
+<div class="floaty" style="position: absolute; left: -10%; top: 58%; animation-delay: -3s; background: var(--surface); border-radius: 18px; padding: 12px 16px; box-shadow: 0 0 0 1px rgba(23,23,23,.05), 0 24px 48px -24px rgba(23,23,23,.3); display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 11px; color: var(--ink2)">Fuerza de agarre</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 20px; font-weight: 600">44 <span style="font-size: 12px; color: var(--ink2); font-weight: 400">kg</span></span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 11px; font-weight: 600; color: var(--ink2)">Dentro del óptimo</span>
+</div>
+<div class="floaty" style="position: absolute; left: 10%; bottom: 2%; animation-delay: -4s; background: var(--dark); color: #FFFFFF; border-radius: 999px; padding: 10px 16px; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 500">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #17CEFF; display: block"></span>Leer · Diseñar · Ejecutar · Medir</div>
+</div>
+</div>
+</section>
+
+
+<section id="mision" style="padding: 120px 0">
+<div style="max-width: 1040px; margin: 0 auto; padding: 0 32px">
+<p class="ink-p" style="font-family: 'Sora', Arial, sans-serif; margin: 0; font-size: 44px; line-height: 1.28; font-weight: 400; letter-spacing: -0.02em">
+<template v-for="(w, i1_) in R.ink"><span :style="w.st">{{ (w.t) + " " }}</span></template>
+</p>
+</div>
+</section>
+
+<section style="padding: 40px 0 80px">
+<div style="max-width: 1040px; margin: 0 auto; padding: 0 32px">
+<blockquote class="rv" style="margin: 0 auto; max-width: 900px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 22px">
+<span aria-hidden="true" style="width: 48px; height: 4px; border-radius: 999px; background: #FCDD00; display: block"></span>
+<p style="font-family: 'Sora', Arial, sans-serif; margin: 0; font-size: 34px; line-height: 1.3; font-weight: 400; letter-spacing: -0.02em">“La enfermedad crónica no debería ser una herencia. <span class="gt" style="font-weight: 600">Debería ser una decisión que aprendimos a evitar.</span>”</p>
+</blockquote>
+</div>
+</section>
+
+<section id="brecha" style="padding: 120px 0; scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 40px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 18px"><span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">¿POR QUÉ?</span>
+<h2 class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">En México, el riesgo crónico <span class="gt" style="font-weight: 600">se detecta tarde.</span></h2></div>
+<p class="rv" style="--d: 120ms; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2); max-width: 480px">Y quien sí tiene estudios casi nunca recibe un plan para actuar sobre ellos. Los resultados se quedan en el cajón, con un “cuídese” como única instrucción.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
+<div class="rv card-h" style="--d: 0ms; border: 1px solid var(--line); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px; background: var(--surface)">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 52px; font-weight: 300; letter-spacing: -0.04em">80%</span>
+<span style="font-size: 15px; line-height: 1.5; color: var(--ink2); flex-grow: 1">de las muertes prematuras por enfermedades crónicas en el mundo se deben a cuatro grupos: cardiovasculares, cáncer, respiratorias crónicas y diabetes.</span>
+<a href="https://www.who.int/es/news-room/fact-sheets/detail/noncommunicable-diseases" style="font-size: 13px; font-weight: 600">Fuente: OMS, 2025 ↗</a>
+</div>
+<div class="rv card-h" style="--d: 90ms; border: 1px solid var(--line); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px; background: var(--surface)">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 52px; font-weight: 300; letter-spacing: -0.04em">65.6%</span>
+<span style="font-size: 15px; line-height: 1.5; color: var(--ink2); flex-grow: 1">de los menores de 40 años con diabetes en México no está diagnosticado.</span>
+<a href="https://ensanut.insp.mx/encuestas/ensanutcontinua2022/doctos/analiticos/21-Diabetes-ENSANUT2022-14832-72458-2-10-20230619.pdf" style="font-size: 13px; font-weight: 600">Fuente: Ensanut 2022 ↗</a>
+</div>
+<div class="rv card-h" style="--d: 180ms; border: 1px solid var(--line); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px; background: var(--surface)">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 52px; font-weight: 300; letter-spacing: -0.04em">1 de 3</span>
+<span style="font-size: 15px; line-height: 1.5; color: var(--ink2); flex-grow: 1">niñas y niños de 5 a 11 años en México vive con sobrepeso u obesidad.</span>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12088695/" style="font-size: 13px; font-weight: 600">Fuente: PubMed Central, 2024 ↗</a>
+</div>
+<div class="rv card-h" style="--d: 270ms; border: 1px solid var(--line); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px; background: var(--surface)">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 52px; font-weight: 300; letter-spacing: -0.04em">80%</span>
+<span style="font-size: 15px; line-height: 1.5; color: var(--ink2); flex-grow: 1">de la carga de enfermedades crónicas no transmisibles en México la representa el síndrome cardiovascular-renal-metabólico (CKM).</span>
+<a href="https://www.gob.mx/salud/prensa/secretaria-implementa-un-modelo-nacional-de-atencion-integral-del-sindrome-cardio-renal-metabolico?idiom=es" style="font-size: 13px; font-weight: 600">Fuente: Secretaría de Salud ↗</a>
+</div>
+</div>
+<div class="rv" style="border-top: 1px solid var(--line); padding-top: 64px; margin-top: 16px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
+<img src="assets/img/isotipo-blanco.png" alt="" aria-hidden="true" style="width: 40px; height: auto; filter: brightness(0)">
+<p style="font-family: 'Sora', Arial, sans-serif; margin: 0; font-size: 68px; line-height: 1.02; font-weight: 400; letter-spacing: -0.04em">La salud merece <span class="gt" style="font-weight: 600">una evolución.</span></p>
+</div>
+</div>
+</section>
+
+<section id="metodo" style="padding: 120px 0; scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 760px">
+<span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">¿CÓMO?</span>
+<h2 class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Leer. Diseñar. Ejecutar. Medir. <span class="gt" style="font-weight: 600">Y otra vez.</span></h2>
+<p class="rv" style="--d: 160ms; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">La longevidad se aborda mejor como un problema de ingeniería que como un problema de salud clínica: entender el sistema, mover una variable a la vez y comprobar con una nueva medición.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 56px; align-items: center">
+<div class="rv" style="position: relative; width: 100%; max-width: 520px; aspect-ratio: 1 / 1; justify-self: center">
+<div aria-hidden="true" class="glow" style="position: absolute; inset: 18%; border-radius: 50%; background: radial-gradient(closest-side, rgba(49,28,198,.35), rgba(23,206,255,.18) 55%, rgba(255,255,255,0)); filter: blur(18px)"></div>
+<svg viewBox="0 0 500 500" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible">
+<defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#311CC6"></stop><stop offset="1" stop-color="#17CEFF"></stop></linearGradient></defs>
+<g class="spin-r"><circle cx="250" cy="250" r="232" fill="none" stroke="#D5D7DD" stroke-width="1" stroke-dasharray="2 8"></circle></g>
+<circle cx="250" cy="250" r="186" fill="none" stroke="#EEEFF1" stroke-width="6"></circle>
+<circle cx="250" cy="250" r="186" fill="none" stroke="#42475B" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100" transform="rotate(-90 250 250)" :style="R.arc"></circle>
+<g class="spin"><circle cx="250" cy="250" r="140" fill="none" stroke="#D5D7DD" stroke-width="1" stroke-dasharray="60 20 4 20"></circle></g>
+<g class="beat"><circle cx="250" cy="250" r="92" fill="url(#mg)"></circle></g>
+</svg>
+<div class="beat" style="position: absolute; left: 50%; top: 50%; width: 34%; margin-left: -17%; margin-top: -17%; aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #FFFFFF; text-align: center; font-family: 'Sora', Arial, sans-serif">
+<span style="font-size: 11px; letter-spacing: .12em; opacity: .85">{{ "PASO " + (R.cur.num) }}</span>
+<span style="font-size: 26px; font-weight: 600; letter-spacing: -0.02em">{{ (R.cur.name) }}</span>
+</div>
+<template v-for="(s, i2_) in R.steps">
+<button type="button" @mouseenter="s.pick" @focus="s.pick" @click="s.pick" :aria-pressed="s.on" :aria-label="&quot;Paso &quot;+(s.num)+&quot;: &quot;+(s.name)+&quot;&quot;" :style="s.node">
+<span style="font-size: 11px; letter-spacing: .06em">{{ (s.num) }}</span>
+<span style="font-size: 14px; font-weight: 600">{{ (s.name) }}</span>
+</button>
+</template>
+</div>
+<div class="rv" style="--d: 120ms; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; gap: 6px"><template v-for="(s, i3_) in R.steps"><span :style="s.bar"></span></template></div>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .1em; color: var(--ink2)">{{ "PASO " + (R.cur.num) + " DE 04" }}</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 40px; font-weight: 600; letter-spacing: -0.03em"><span class="gt">{{ (R.cur.name) }}</span></span>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">{{ (R.cur.long) }}</p>
+<div style="background: var(--soft); border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .1em; color: var(--ink2)">LO QUE TE LLEVAS</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 16px; line-height: 1.5; font-weight: 600">{{ (R.cur.gets) }}</span>
+</div>
+<span style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--ink2)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#311CC6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"></path><path d="M21 3v5h-5"></path></svg>Pasa el cursor o toca cada paso para completar el ciclo.</span>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 0; border-top: 1px solid var(--line)">
+<div class="rv" style="padding: 28px 24px 8px 0; display: flex; flex-direction: column; gap: 10px">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#311CC6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"></path></svg>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 17px; font-weight: 600">Fuerza y movimiento</span>
+<span style="font-size: 14px; line-height: 1.55; color: var(--ink2)">Entrenamiento de fuerza, capacidad aeróbica y movilidad, dosificado a tu nivel y a tu agenda.</span>
+</div>
+<div class="rv" style="--d: 90ms; padding: 28px 24px 8px 0; display: flex; flex-direction: column; gap: 10px">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#311CC6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2 2M9 2h6"></path></svg>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 17px; font-weight: 600">Nutrición</span>
+<span style="font-size: 14px; line-height: 1.55; color: var(--ink2)">Ajustes nutricionales y de suplementación específicos a tu contexto.</span>
+</div>
+<div class="rv" style="--d: 180ms; padding: 28px 24px 8px 0; display: flex; flex-direction: column; gap: 10px">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#311CC6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"></path></svg>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 17px; font-weight: 600">Sueño y recuperación</span>
+<span style="font-size: 14px; line-height: 1.55; color: var(--ink2)">Horarios, luz y manejo del estrés. Lo que pasa de noche también se ve en tus marcadores.</span>
+</div>
+<div class="rv" style="--d: 270ms; padding: 28px 24px 8px 0; display: flex; flex-direction: column; gap: 10px">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#311CC6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2"></circle><circle cx="5" cy="18" r="2"></circle><circle cx="19" cy="12" r="3"></circle><path d="M7 6.8l9.3 4M7 17.2l9.3-4"></path></svg>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 17px; font-weight: 600">Integración</span>
+<span style="font-size: 14px; line-height: 1.55; color: var(--ink2)">Integro todos tus datos y hábitos en un plan direccionado a tu objetivo de salud.</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 120px 0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<h2 class="h2b rv" style="margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Tu primer ciclo, <span class="gt" style="font-weight: 600">3 meses.</span></h2>
+<p class="rv" style="--d: 100ms; margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2); max-width: 380px">Los hábitos que ya se sostienen solos son la base del siguiente ciclo.</p>
+</div>
+<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px">
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 7px; height: 2px; background: linear-gradient(90deg, #311CC6, #17CEFF, #FCDD00); opacity: .5"></div>
+<div class="rv" style="position: relative; display: flex; flex-direction: column; gap: 10px"><span style="width: 16px; height: 16px; border-radius: 50%; background: #311CC6; box-shadow: 0 0 0 6px var(--surface); display: block"></span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; color: var(--ink2); margin-top: 10px">SEMANA 1 A 2</span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 20px; font-weight: 600">Valoración</span><span style="font-size: 15px; line-height: 1.55; color: var(--ink2)">Revisamos tus estudios, tu historia y tu contexto. Definimos objetivos.</span></div>
+<div class="rv" style="--d: 100ms; position: relative; display: flex; flex-direction: column; gap: 10px"><span style="width: 16px; height: 16px; border-radius: 50%; background: #2A4FD6; box-shadow: 0 0 0 6px var(--surface); display: block"></span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; color: var(--ink2); margin-top: 10px">SEMANA 3</span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 20px; font-weight: 600">Tu plan de acción</span><span style="font-size: 15px; line-height: 1.55; color: var(--ink2)">Recibes tu guía para generar cambios específicos en hábitos y acciones diarias.</span></div>
+<div class="rv" style="--d: 200ms; position: relative; display: flex; flex-direction: column; gap: 10px"><span style="width: 16px; height: 16px; border-radius: 50%; background: #17CEFF; box-shadow: 0 0 0 6px var(--surface); display: block"></span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; color: var(--ink2); margin-top: 10px">SEMANAS 3 A 12</span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 20px; font-weight: 600">Ejecución acompañada</span><span style="font-size: 15px; line-height: 1.55; color: var(--ink2)">Revisión quincenal. Ajustamos según tu progreso y sumamos hábitos cuando los primeros ya se sostienen solos.</span></div>
+<div class="rv" style="--d: 300ms; position: relative; display: flex; flex-direction: column; gap: 10px"><span style="width: 16px; height: 16px; border-radius: 50%; background: #FCDD00; box-shadow: 0 0 0 6px var(--surface); display: block"></span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; color: var(--ink2); margin-top: 10px">CIERRE DE CICLO</span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 20px; font-weight: 600">Nueva medición</span><span style="font-size: 15px; line-height: 1.55; color: var(--ink2)">Repetimos los marcadores y comparamos contra tu línea base. Arranca el siguiente ciclo.</span></div>
+</div>
+</div>
+</section>
+
+<section id="que" style="padding: 120px 0; background: var(--soft); scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 760px">
+<span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">¿QUÉ?</span>
+<h2 class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Salud preventiva <span class="gt" style="font-weight: 600">basada en tus datos.</span></h2>
+<p class="rv" style="--d: 160ms; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2); max-width: 580px">Trabajo contigo sobre tus propios estudios. Los entendemos, diseñamos un sistema de hábitos priorizado por impacto, lo ejecutamos juntos y volvemos a medir.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 64px; align-items: center">
+<div class="rv" style="position: relative; width: 100%; max-width: 540px; aspect-ratio: 1 / 1; justify-self: center; margin: 0 auto">
+<div aria-hidden="true" class="glow" style="position: absolute; inset: 16%; border-radius: 50%; background: radial-gradient(closest-side, rgba(49,28,198,.35), rgba(23,206,255,.18) 55%, rgba(255,255,255,0)); filter: blur(18px)"></div>
+<svg viewBox="0 0 500 500" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible">
+<defs><linearGradient id="qg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#311CC6"></stop><stop offset="1" stop-color="#17CEFF"></stop></linearGradient></defs>
+<g class="spin-r"><circle cx="250" cy="250" r="226" fill="none" stroke="#D5D7DD" stroke-width="1" stroke-dasharray="2 8"></circle></g>
+<g class="spin"><circle cx="250" cy="250" r="186" fill="none" stroke="url(#qg)" stroke-width="2" stroke-dasharray="120 40 8 40" opacity=".7"></circle><circle cx="436" cy="250" r="5" fill="#17CEFF"></circle><circle cx="64" cy="250" r="4" fill="#FCDD00"></circle></g>
+<g class="spin-r"><circle cx="250" cy="250" r="140" fill="none" stroke="#D5D7DD" stroke-width="1"></circle></g>
+<g class="beat"><circle cx="250" cy="250" r="96" fill="url(#qg)"></circle></g>
+</svg>
+<div class="beat" style="position: absolute; left: 50%; top: 50%; width: 36%; margin-left: -18%; margin-top: -18%; aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #FFFFFF; text-align: center">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 11px; letter-spacing: .12em; opacity: .85">EN EL CENTRO</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 22px; font-weight: 600">Tus datos</span>
+</div>
+<span style="position: absolute; left: 50%; top: 22%; transform: translate(-50%, -50%); background: var(--dark); color: #FFFFFF; border-radius: 999px; padding: 7px 12px; font-family: 'Sora', Arial, sans-serif; font-size: 12px; font-weight: 600; white-space: nowrap">01 · Leer</span>
+<span style="position: absolute; left: 78%; top: 50%; transform: translate(-50%, -50%); background: var(--dark); color: #FFFFFF; border-radius: 999px; padding: 7px 12px; font-family: 'Sora', Arial, sans-serif; font-size: 12px; font-weight: 600; white-space: nowrap">02 · Diseñar</span>
+<span style="position: absolute; left: 50%; top: 78%; transform: translate(-50%, -50%); background: var(--dark); color: #FFFFFF; border-radius: 999px; padding: 7px 12px; font-family: 'Sora', Arial, sans-serif; font-size: 12px; font-weight: 600; white-space: nowrap">03 · Ejecutar</span>
+<span style="position: absolute; left: 22%; top: 50%; transform: translate(-50%, -50%); background: var(--dark); color: #FFFFFF; border-radius: 999px; padding: 7px 12px; font-family: 'Sora', Arial, sans-serif; font-size: 12px; font-weight: 600; white-space: nowrap">04 · Medir</span>
+<div class="floaty" style="position: absolute; left: -2%; top: 6%; background: #FFFFFF; border-radius: 999px; padding: 10px 16px; box-shadow: 0 0 0 1px rgba(23,23,23,.05), 0 24px 48px -24px rgba(23,23,23,.3); display: flex; align-items: center; gap: 10px; font-family: 'Sora', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #171717"><span style="width: 10px; height: 10px; border-radius: 50%; background: #311CC6; display: block"></span>Personalizada</div>
+<div class="floaty" style="position: absolute; right: -4%; top: 22%; animation-delay: -2s; background: #FFFFFF; border-radius: 999px; padding: 10px 16px; box-shadow: 0 0 0 1px rgba(23,23,23,.05), 0 24px 48px -24px rgba(23,23,23,.3); display: flex; align-items: center; gap: 10px; font-family: 'Sora', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #171717"><span style="width: 10px; height: 10px; border-radius: 50%; background: #17CEFF; display: block"></span>Preventiva</div>
+<div class="floaty" style="position: absolute; left: 6%; bottom: 4%; animation-delay: -4s; background: #FFFFFF; border-radius: 999px; padding: 10px 16px; box-shadow: 0 0 0 1px rgba(23,23,23,.05), 0 24px 48px -24px rgba(23,23,23,.3); display: flex; align-items: center; gap: 10px; font-family: 'Sora', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #171717"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FCDD00; display: block"></span>Proactiva</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; color: var(--ink2)">ANILLO EXTERIOR · LO QUE GUÍA TODO</span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Mi estrategia</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 12px; height: 12px; margin-top: 6px; border-radius: 50%; background: #311CC6"></span><span style="font-size: 15px; line-height: 1.55"><strong style="font-weight: 600">Personalizada:</strong> <span style="color: var(--ink2)">a tu biología, tu historia familiar y tu contexto, no al promedio.</span></span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 12px; height: 12px; margin-top: 6px; border-radius: 50%; background: #17CEFF"></span><span style="font-size: 15px; line-height: 1.55"><strong style="font-weight: 600">Preventiva:</strong> <span style="color: var(--ink2)">reducir el riesgo antes del diagnóstico.</span></span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 12px; height: 12px; margin-top: 6px; border-radius: 50%; background: #FCDD00"></span><span style="font-size: 15px; line-height: 1.55"><strong style="font-weight: 600">Proactiva:</strong> <span style="color: var(--ink2)">adelantarte, medir antes de los síntomas.</span></span></div>
+</div>
+<div class="rv" style="--d: 120ms; display: flex; flex-direction: column; gap: 14px; border-top: 1px solid var(--line); padding-top: 24px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; color: var(--ink2)">ANILLO INTERIOR · UN CICLO QUE SE REPITE</span><span style="font-family: 'Sora', Arial, sans-serif; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Mi método</span></div>
+<div style="display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 12px; font-size: 15px; line-height: 1.55"><span style="width: 30px; height: 30px; border-radius: 9px; background: var(--dark); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Sora', Arial, sans-serif; font-size: 11px">01</span><span><strong style="font-weight: 600">Leer:</strong> <span style="color: var(--ink2)">medir tu línea base y entender tus datos con acompañamiento profesional: qué es señal, qué es ruido y cuál es tu riesgo.</span></span></div>
+<div style="display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 12px; font-size: 15px; line-height: 1.55"><span style="width: 30px; height: 30px; border-radius: 9px; background: var(--dark); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Sora', Arial, sans-serif; font-size: 11px">02</span><span><strong style="font-weight: 600">Diseñar:</strong> <span style="color: var(--ink2)">priorizar el 80/20, empezando por lo que más mueve tu riesgo, y construir tu plan.</span></span></div>
+<div style="display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 12px; font-size: 15px; line-height: 1.55"><span style="width: 30px; height: 30px; border-radius: 9px; background: var(--dark); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Sora', Arial, sans-serif; font-size: 11px">03</span><span><strong style="font-weight: 600">Ejecutar:</strong> <span style="color: var(--ink2)">hábitos pequeños, un entorno que ayude y apoyo de otras personas.</span></span></div>
+<div style="display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 12px; font-size: 15px; line-height: 1.55"><span style="width: 30px; height: 30px; border-radius: 9px; background: var(--dark); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Sora', Arial, sans-serif; font-size: 11px">04</span><span><strong style="font-weight: 600">Medir:</strong> <span style="color: var(--ink2)">comparar con tu línea base (proceso y resultado), decidir qué mantener, ajustar o dejar, y volver a leer.</span></span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section id="guia" style="padding: 200px 0 40px; scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
+<div class="rv" style="position: relative; border-radius: 36px; background: var(--dark); color: #FFFFFF; padding: 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 48px; align-items: center">
+<div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 36px; overflow: hidden; pointer-events: none"><div aria-hidden="true" class="drift" style="position: absolute; left: -15%; bottom: -60%; width: 700px; height: 700px; border-radius: 50%; background: radial-gradient(closest-side, rgba(49,28,198,.45), rgba(23,23,23,0)); pointer-events: none"></div></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 20px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #17CEFF">ACCEDE GRATIS</span>
+<h2 class="h2b" style="margin: 0; font-size: 48px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">The Longevity Blueprint</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D5D7DD; max-width: 520px">Una guía de 8 días para entender tu biología, medirla en el tiempo y diseñar, con ciencia y método, para vivir más años y vivirlos bien.</p>
+<template v-if="R.guideNotSent">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end">
+<label style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 500; color: #D5D7DD">Tu correo electrónico<input type="email" :value="R.guideEmail" @input="R.setGuideEmail" autocomplete="email" placeholder="nombre@correo.com" style="height: 54px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.08); color: #FFFFFF; border-radius: 999px; padding: 0 22px; font-size: 16px; font-family: inherit"></label>
+<button type="button" @click="R.sendGuide" style="height: 54px; border: 0; border-radius: 999px; background: #FFFFFF; color: #171717; padding: 0 28px; font-size: 16px; font-weight: 600">Accede gratis</button>
+</div>
+<span style="font-size: 12px; line-height: 1.5; color: #B9BCC8">Al descargarla te suscribes a las novedades del blog. Puedes darte de baja cuando quieras. Consulta el <a href="privacidad.html" style="color: #FFFFFF">aviso de privacidad</a>.</span>
+</template>
+<template v-if="R.guideSent">
+<div style="background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 18px; padding: 18px 20px; font-size: 16px; line-height: 1.5"><strong style="color: #17CEFF; font-weight: 600">¡Listo!</strong> Te enviaremos la guía a <strong style="font-weight: 600">{{ (R.guideEmail) }}</strong>.</div>
+</template>
+</div>
+<div class="ipad-wrap" style="position: relative; justify-self: center; align-self: start; width: 100%; max-width: 460px; margin: -170px 0 -40px"><img class="floaty" src="assets/img/ipad-longevity-blueprint.png" alt="The Longevity Blueprint en un iPad: tu ruta de 8 días" style="width: 100%; height: auto; display: block"></div>
+</div>
+</div>
+</section>
+
+<section id="marcadores" style="padding: 120px 0; scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 640px">
+<span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">LA INTERPRETACIÓN HACE LA DIFERENCIA</span>
+<h2 class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Tus marcadores, <span class="gt" style="font-weight: 600">en claro.</span></h2>
+<p class="rv" style="--d: 160ms; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">Cambia de vista y toca un marcador para leerlo.</p>
+</div>
+<div class="rv" style="--d: 220ms; display: flex; gap: 4px; background: var(--soft); border-radius: 999px; padding: 4px">
+<button type="button" @click="R.showRaw" :aria-pressed="R.isRaw" :style="R.rawPill">Como te lo entregan</button>
+<button type="button" @click="R.showLeo" :aria-pressed="R.isLeo" :style="R.leoPill">Como lo leo yo</button>
+</div>
+</div>
+
+<template v-if="R.isRaw">
+<div class="rise" style="animation-duration: .7s; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 56px; align-items: center">
+<div style="background: #FBFBF7; border: 1px solid #E3E2DA; border-radius: 8px; padding: 28px 30px; font-family: 'Courier New', monospace; color: #2B2B2B; box-shadow: 0 30px 50px -30px rgba(0,0,0,.35); transform: rotate(-1.5deg)">
+<div style="display: flex; justify-content: space-between; gap: 12px; border-bottom: 2px solid #2B2B2B; padding-bottom: 14px; margin-bottom: 10px">
+<div><div style="font-weight: 700; font-size: 15px">LABORATORIO CLÍNICO</div><div style="font-size: 12px; color: #5A5A5A">QUÍMICA SANGUÍNEA · PERFIL METABÓLICO</div></div>
+<div style="font-size: 12px; text-align: right; color: #5A5A5A">FOLIO 000184<br>PACIENTE [NOMBRE]</div>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr) minmax(0, 1.2fr) 28px; gap: 8px; font-size: 11px; color: #5A5A5A; padding: 6px 0"><span>ESTUDIO</span><span>RESULTADO</span><span>REFERENCIA</span><span></span></div>
+<template v-for="(m, i4_) in R.markers">
+<button type="button" @click="m.pick" :style="m.rawRow"><span style="text-align: left">{{ (m.raw) }}</span><span style="text-align: left; font-weight: 700">{{ (m.val) + " " + (m.unit) }}</span><span style="text-align: left">{{ (m.refLab) }}</span><span style="text-align: left; font-weight: 700">{{ (m.flag) + "*" }}</span></button>
+</template>
+<div style="font-size: 11px; color: #5A5A5A; margin-top: 14px">* Valor fuera de rango de referencia. Consulte a su médico.</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p style="font-family: 'Sora', Arial, sans-serif; margin: 0; font-size: 28px; line-height: 1.3; font-weight: 400; letter-spacing: -0.02em">Así llegan casi todos los resultados: <span class="gt" style="font-weight: 600">siglas, números y un asterisco.</span></p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--ink2)">Seis de seis marcadores fuera de rango, y ninguna instrucción sobre qué hacer. Cambia a “Como lo leo yo” para ver la diferencia.</p>
+<button type="button" class="btn-flow" @click="R.showLeo" style="align-self: flex-start; color: #FFFFFF; border: 0; border-radius: 999px; height: 50px; padding: 0 24px; font-size: 15px; font-weight: 600">Ver como lo leo yo</button>
+</div>
+</div>
+</template>
+
+<template v-if="R.isLeo">
+<div class="rise" style="animation-duration: .7s; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px; align-items: start">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 12px">
+<template v-for="(m, i5_) in R.markers">
+<button type="button" @click="m.pick" :aria-pressed="m.on" :style="m.card">
+<span style="font-size: 13px; line-height: 1.35; color: var(--ink2)">{{ (m.plain) }}</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 30px; font-weight: 300; letter-spacing: -0.03em">{{ (m.val) + " " }}<span style="font-size: 13px; font-weight: 400; color: var(--ink2)">{{ (m.unit) }}</span></span>
+<span style="font-size: 12px; color: var(--ink2)">{{ "Óptimo: " + (m.ref) }}</span>
+<span :style="m.flagSt">{{ (m.flagText) }}</span>
+</button>
+</template>
+</div>
+<div class="floaty" style="position: relative">
+<div aria-hidden="true" style="position: absolute; inset: 10% -4% -6% 8%; border-radius: 40px; background: linear-gradient(135deg, rgba(49,28,198,.22), rgba(23,206,255,.22)); filter: blur(40px)"></div>
+<div style="position: relative; background: var(--surface); border-radius: 28px; padding: 30px; box-shadow: 0 0 0 1px rgba(23,23,23,.06), 0 40px 80px -40px rgba(49,28,198,.45); display: flex; flex-direction: column; gap: 18px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .1em; color: #311CC6">{{ "LO QUE DICE TU " + (R.sel.shortUp) }}</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 44px; font-weight: 300; letter-spacing: -0.04em">{{ (R.sel.val) + " " }}<span style="font-size: 16px; font-weight: 400; color: var(--ink2)">{{ (R.sel.unit) }}</span></span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="position: relative; height: 10px; border-radius: 999px; background: var(--soft2)"><div :style="R.sel.zone"></div><div :style="R.sel.dot"></div></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 12px; color: var(--ink2)"><span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 6px; border-radius: 999px; background: linear-gradient(90deg, #311CC6, #17CEFF); display: block"></span>Rango óptimo</span><span style="display: flex; align-items: center; gap: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #ED4B0C; display: block"></span>Tu valor</span></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div style="border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px"><div style="font-size: 12px; color: var(--ink2)">Referencia clínica habitual</div><div style="font-family: 'Sora', Arial, sans-serif; font-size: 16px; font-weight: 600; margin-top: 4px">{{ (R.sel.refLab) + " " + (R.sel.unit) }}</div></div>
+<div style="background: #311CC6; color: #FFFFFF; border-radius: 16px; padding: 12px 14px"><div style="font-size: 12px; color: #DCD8FA">Referencia óptima</div><div style="font-family: 'Sora', Arial, sans-serif; font-size: 16px; font-weight: 600; margin-top: 4px">{{ (R.sel.ref) + " " + (R.sel.unit) }}</div></div>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink)">{{ (R.sel.text) }}</p>
+<div style="background: var(--soft); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #311CC6">TIP: compara con biomarcadores relacionados</span>
+<template v-for="(r, i6_) in R.sel.related"><span style="display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 8px; align-items: baseline; font-size: 15px; line-height: 1.45"><span style="width: 7px; height: 7px; border-radius: 50%; background: #311CC6; display: block"></span><span>{{ (r) }}</span></span></template>
+</div>
+<a class="btn-flow" href="#primera-lectura" style="align-self: flex-start; color: #FFFFFF; text-decoration: none; border-radius: 999px; height: 48px; padding: 0 22px; display: flex; align-items: center; font-size: 15px; font-weight: 600">Revisa mis marcadores</a>
+</div>
+</div>
+</div>
+</template>
+</div>
+</section>
+
+
+<section id="para-ti" style="padding: 120px 0; scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">¿ES PARA TI?</span>
+<h2 id="te-reconoces" class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">¿Te <span class="gt" style="font-weight: 600">reconoces?</span></h2>
+</div>
+<div class="rv" style="--d: 140ms; display: flex; flex-wrap: wrap; gap: 8px">
+<template v-for="(p, i7_) in R.personas"><button type="button" @click="p.pick" :aria-pressed="p.on" :style="p.btn">{{ (p.tab) }}</button></template>
+</div>
+<div class="rv" style="--d: 200ms; position: relative; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 40px; background: var(--dark); color: #FFFFFF; border-radius: 32px; padding: 48px">
+<div aria-hidden="true" class="drift" style="position: absolute; left: -15%; bottom: -60%; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(closest-side, rgba(49,28,198,.45), rgba(23,23,23,0)); pointer-events: none"></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 18px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .06em; color: #17CEFF">{{ (R.per.age) }}</span>
+<p style="font-family: 'Sora', Arial, sans-serif; margin: 0; font-size: 28px; line-height: 1.3; font-weight: 400; letter-spacing: -0.02em">{{ "“" + (R.per.voice) + "”" }}</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9CBC6">{{ (R.per.desc) }}</p>
+</div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; color: #B9BCC8">LO QUE MEDIMOS CONTIGO</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<template v-for="(k, i8_) in R.per.kpis"><span class="chip" style="border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 8px 14px; font-size: 14px">{{ (k) }}</span></template>
+</div>
+<a href="#primera-lectura" style="font-family: 'Sora', Arial, sans-serif; align-self: flex-start; margin-top: 14px; background: #FFFFFF; color: #171717; text-decoration: none; border-radius: 999px; height: 50px; padding: 0 24px; display: flex; align-items: center; font-size: 15px; font-weight: 600">Esto soy yo</a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px; margin-top: 24px">
+<h3 class="rv" style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">No es para ti si…</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 24px">
+<div class="rv" style="border-top: 1px solid var(--line); padding-top: 18px; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A9DAA" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 17px; font-weight: 600">Buscas la pastilla milagrosa</span><span style="font-size: 15px; line-height: 1.5; color: var(--ink2)">Un suplemento o protocolo que resuelva sin cambiar tu estilo de vida.</span></span></div>
+<div class="rv" style="--d: 90ms; border-top: 1px solid var(--line); padding-top: 18px; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A9DAA" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 17px; font-weight: 600">No quieres medir</span><span style="font-size: 15px; line-height: 1.5; color: var(--ink2)">Sin estudios de seguimiento no hay método, solo opinión.</span></span></div>
+<div class="rv" style="--d: 180ms; border-top: 1px solid var(--line); padding-top: 18px; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A9DAA" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 17px; font-weight: 600">Buscas bajar de talla sin importar tu salud</span><span style="font-size: 15px; line-height: 1.5; color: var(--ink2)">Es válido, pero es otra categoría. Aquí trabajamos priorizando la salud.</span></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sobre-mi" style="padding: 120px 0; scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 64px; align-items: center">
+<div class="rv bg-flow" style="position: relative; aspect-ratio: 4 / 5; border-radius: 32px; overflow: hidden; background: linear-gradient(120deg, #311CC6 0%, #17CEFF 50%, #311CC6 100%); background-size: 200% 200%">
+<img src="assets/img/leo-corriendo.png" alt="Leo Arévalo corriendo en una carrera de trail" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% center; display: block; opacity: .8">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(49,28,198,.35) 0%, rgba(49,28,198,0) 26%)"></div>
+<img src="assets/img/isotipo-blanco.png" alt="" aria-hidden="true" style="position: absolute; top: 28px; left: 28px; width: 54px; height: auto; display: block; opacity: .95">
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">SOBRE MÍ</span>
+<h2 class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Antes de recomendarlo, <span class="gt" style="font-weight: 600">lo pruebo en mí.</span></h2>
+<p class="rv" style="--d: 160ms; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">No soy médico. Vengo de la ingeniería y me he especializado en la integración de sistemas. En los últimos 12 años me he dedicado a estudiar fisiología humana, metabolismo, fisiología deportiva y biogerontología.</p>
+<p class="rv" style="--d: 220ms; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">Mi enfoque se basa en la evidencia, se aplica de forma práctica y siempre incluye una buena dosis de curiosidad: <strong style="color: var(--ink); font-weight: 600">todos estamos aprendiendo, así que mantengamos la curiosidad.</strong></p>
+<div class="rv" style="--d: 280ms; display: flex; flex-direction: column; gap: 14px; margin-top: 12px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; color: var(--ink2)">COLABORO EN</span>
+<div style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)">
+<div class="mq" style="font-family: 'Sora', Arial, sans-serif; display: flex; width: max-content; gap: 56px; font-size: 22px; font-weight: 600; color: #9A9DAA; letter-spacing: -0.01em">
+<span>Outliers</span><span>LevelUp</span><span>OptiSport</span><span>Aureon Helix</span><span>Outliers</span><span>LevelUp</span><span>OptiSport</span><span>Aureon Helix</span><span aria-hidden="true">Outliers</span><span aria-hidden="true">LevelUp</span><span aria-hidden="true">OptiSport</span><span aria-hidden="true">Aureon Helix</span><span aria-hidden="true">Outliers</span><span aria-hidden="true">LevelUp</span><span aria-hidden="true">OptiSport</span><span aria-hidden="true">Aureon Helix</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="casos" style="padding: 120px 0; scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 640px">
+<span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">TESTIMONIOS</span>
+<h2 class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Casos de <span class="gt" style="font-weight: 600">éxito.</span></h2>
+</div>
+<p class="rv" style="--d: 140ms; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2); max-width: 380px">Personas que empezaron a usar su biología a su favor.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
+<a class="rv card-h" href="https://www.instagram.com/p/DMTAJ4Wghyu/" style="position: relative; aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden; background: linear-gradient(170deg, #171717 0%, #311CC6 120%); color: #FFFFFF; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; padding: 24px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; opacity: .8">TESTIMONIO 01</span>
+<span style="align-self: center; width: 72px; height: 72px; border-radius: 50%; background: rgba(255,255,255,.14); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 14px; font-weight: 600">Ver en Instagram ↗</span>
+</a>
+<a class="rv card-h" href="https://www.instagram.com/p/DM9UyzbAIMT/" style="--d: 100ms; position: relative; aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden; background: linear-gradient(170deg, #311CC6 0%, #17CEFF 130%); color: #FFFFFF; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; padding: 24px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; opacity: .8">TESTIMONIO 02</span>
+<span style="align-self: center; width: 72px; height: 72px; border-radius: 50%; background: rgba(255,255,255,.18); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 14px; font-weight: 600">Ver en Instagram ↗</span>
+</a>
+<a class="rv card-h" href="https://www.instagram.com/p/DN1ELkW3peo/" style="--d: 200ms; position: relative; aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden; background: linear-gradient(170deg, #171717 0%, #42475B 140%); color: #FFFFFF; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; padding: 24px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; opacity: .8">TESTIMONIO 03</span>
+<span style="align-self: center; width: 72px; height: 72px; border-radius: 50%; background: rgba(255,255,255,.14); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 14px; font-weight: 600">Ver en Instagram ↗</span>
+</a>
+</div>
+<span class="rv" style="font-size: 13px; color: var(--ink2)">Testimonios compartidos con consentimiento. Cada cuerpo responde distinto: no son una promesa de resultado.</span>
+</div>
+</section>
+
+
+<section id="primera-lectura" style="padding: 120px 0; background: var(--soft); scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 64px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">EL PRIMER PASO</span>
+<h2 class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Agenda tu <span class="gt" style="font-weight: 600">primera sesión.</span></h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div class="rv" style="display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px"><span style="width: 44px; height: 44px; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 1px #E6E7EA; display: flex; align-items: center; justify-content: center; font-family: 'Sora', Arial, sans-serif; font-size: 13px; color: #311CC6">01</span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 18px; font-weight: 600">Te escribo por WhatsApp</span><span style="font-size: 15px; line-height: 1.55; color: var(--ink2)">Confirmamos si tiene sentido trabajar juntos.</span></span></div>
+<div class="rv" style="--d: 90ms; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px"><span style="width: 44px; height: 44px; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 1px #E6E7EA; display: flex; align-items: center; justify-content: center; font-family: 'Sora', Arial, sans-serif; font-size: 13px; color: #311CC6">02</span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 18px; font-weight: 600">Agendas tu sesión de valoración</span><span style="font-size: 15px; line-height: 1.55; color: var(--ink2)">30 min · en línea · <strong style="display: inline-block; background: #FCDD00; color: #171717; border-radius: 999px; padding: 2px 10px; font-weight: 600; font-size: 12px; letter-spacing: .06em">GRATIS</strong></span></span></div>
+<div class="rv" style="--d: 180ms; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px"><span style="width: 44px; height: 44px; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 1px #E6E7EA; display: flex; align-items: center; justify-content: center; font-family: 'Sora', Arial, sans-serif; font-size: 13px; color: #311CC6">03</span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 18px; font-weight: 600">Acordamos la manera de trabajar</span><span style="font-size: 15px; line-height: 1.55; color: var(--ink2)">Me compartes tu historial de salud, llenas la documentación que te envío y agendamos nuestra primera sesión.</span></span></div>
+</div>
+</div>
+<div class="rv" style="--d: 120ms; background: var(--surface); border-radius: 32px; padding: 36px; box-shadow: 0 0 0 1px rgba(23,23,23,.05), 0 40px 80px -48px rgba(49,28,198,.45); display: flex; flex-direction: column; gap: 22px">
+<template v-if="R.notSent">
+<div style="display: flex; justify-content: space-between; font-family: 'Sora', Arial, sans-serif; font-size: 12px; color: var(--ink2)"><span>{{ "PASO " + (R.fs) + " DE 3" }}</span><span>MENOS DE UN MINUTO</span></div>
+<div style="height: 4px; border-radius: 999px; background: var(--soft2); overflow: hidden"><div :style="R.progress"></div></div>
+<template v-if="R.fs1">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">¿Qué te trae por aquí?</span>
+<span style="font-size: 14px; color: var(--ink2)">Puedes elegir varias.</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><template v-for="(r, i9_) in R.reasons"><button type="button" @click="r.pick" :aria-pressed="r.on" :style="r.btn">{{ (r.t) }}</button></template></div>
+</div>
+</template>
+<template v-if="R.fs2">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">¿Tienes estudios de laboratorio?</span>
+<template v-for="(h, i10_) in R.have"><button type="button" @click="h.pick" :aria-pressed="h.on" :style="h.btn"><span style="font-family: 'Sora', Arial, sans-serif; font-size: 16px; font-weight: 600">{{ (h.t) }}</span><span style="font-size: 14px; color: var(--ink2)">{{ (h.d) }}</span></button></template>
+</div>
+</template>
+<template v-if="R.fs3">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">¿Dónde te escribo?</span>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Nombre *<input type="text" :value="R.name" @input="R.setName" autocomplete="name" :aria-invalid="R.nameErr" :style="R.nameStyle"></label>
+<template v-if="R.nameErr"><span role="alert" style="font-size: 13px; color: #C23A06">Escribe tu nombre.</span></template>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">WhatsApp *<input type="tel" :value="R.phone" @input="R.setPhone" autocomplete="tel" placeholder="10 dígitos" :aria-invalid="R.phoneErr" :style="R.phoneStyle"></label>
+<template v-if="R.phoneErr"><span role="alert" style="font-size: 13px; color: #C23A06">Escribe un número de WhatsApp válido (al menos 10 dígitos).</span></template>
+<span style="font-size: 12px; color: var(--ink2)">Tus datos se usan solo para contactarte. Consulta nuestro <a href="privacidad.html">aviso de privacidad</a>.</span>
+</div>
+</template>
+<div style="display: flex; justify-content: space-between; gap: 12px">
+<template v-if="R.canBack"><button type="button" @click="R.back" style="background: transparent; border: 1px solid var(--line); border-radius: 999px; height: 50px; padding: 0 22px; font-size: 15px; font-weight: 600; color: var(--ink)">Atrás</button></template>
+<span></span>
+<button type="button" class="btn-flow" @click="R.next" style="color: #FFFFFF; border: 0; border-radius: 999px; height: 50px; padding: 0 26px; font-size: 15px; font-weight: 600">{{ (R.nextLabel) }}</button>
+</div>
+</template>
+<template v-if="R.sent">
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 12px 0">
+<span style="width: 56px; height: 56px; border-radius: 50%; background: linear-gradient(135deg, #311CC6, #17CEFF); display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 26px; font-weight: 600">{{ "Listo" + (R.greet) + "." }}</span>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2)">Te escribo por WhatsApp en menos de 24 horas.</p>
+</div>
+</template>
+</div>
+</div>
+</section>
+
+
+<section id="preguntas" style="padding: 120px 0; scroll-margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div style="flex: 1 1 340px; max-width: 440px; position: sticky; top: 112px; display: flex; flex-direction: column; gap: 18px">
+<span class="rv" style="font-family: 'Sora', Arial, sans-serif; font-size: 13px; letter-spacing: .14em; color: #311CC6">PREGUNTAS FRECUENTES</span>
+<h2 class="h2b rv" style="--d: 80ms; margin: 0; font-size: 54px; line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Preguntas que me hacen <span class="gt" style="font-weight: 600">siempre.</span></h2>
+</div>
+<div class="rv" style="--d: 120ms; flex: 1.4 1 480px; border-top: 1px solid var(--line)">
+<template v-for="(f, i11_) in R.faqs">
+<div style="border-bottom: 1px solid var(--line)">
+<button type="button" class="faq-q" @click="f.toggle" :aria-expanded="f.open" style="width: 100%; min-height: 80px; background: transparent; border: 0; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 24px; text-align: left; font-size: 19px; font-weight: 500; color: var(--ink)">
+<span>{{ (f.q) }}</span><span aria-hidden="true" :style="f.icStyle"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+</button>
+<template v-if="f.open">
+<div class="rise" style="animation-duration: .5s; padding: 0 64px 28px 0; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.65; color: var(--ink2)">
+<template v-for="(x, i12_) in f.pre"><p style="margin: 0">{{ (x) }}</p></template>
+<template v-if="f.hasList"><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><template v-for="(x, i13_) in f.list"><li>{{ (x) }}</li></template></ul></template>
+<template v-for="(x, i14_) in f.post"><p style="margin: 0">{{ (x) }}</p></template>
+</div>
+</template>
+</div>
+</template>
+</div>
+</div>
+</section>
+
+<section id="cierre" style="position: relative; padding: 160px 0; overflow: hidden; text-align: center">
+<div aria-hidden="true" class="drift" style="position: absolute; left: 50%; top: 50%; width: 900px; height: 900px; margin: -450px 0 0 -450px; border-radius: 50%; background: radial-gradient(closest-side, rgba(49,28,198,.16), rgba(23,206,255,.10) 55%, rgba(255,255,255,0))"></div>
+<div style="position: relative; max-width: 900px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; align-items: center; gap: 28px">
+<img class="rv" src="assets/img/isotipo-blanco.png" alt="" aria-hidden="true" style="width: 52px; height: auto; filter: brightness(0)">
+<h2 class="rv" style="--d: 80ms; margin: 0; font-size: 68px; line-height: 1.02; font-weight: 400; letter-spacing: -0.04em">El futuro no se espera. <span class="gt" style="font-weight: 600">Se diseña.</span></h2>
+<p class="rv" style="--d: 160ms; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2); max-width: 560px">Te escribo por WhatsApp, agendamos tu sesión de valoración de 30 minutos y acordamos la manera de trabajar.</p>
+<div class="rv" style="--d: 240ms; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px">
+<a class="btn-flow" href="#primera-lectura" style="font-family: 'Sora', Arial, sans-serif; color: #FFFFFF; text-decoration: none; border-radius: 999px; height: 56px; padding: 0 30px; display: inline-flex; align-items: center; font-size: 16px; font-weight: 600">Agenda tu primera sesión</a>
+<a href="#guia" style="font-family: 'Sora', Arial, sans-serif; border: 1px solid var(--line); color: var(--ink); text-decoration: none; border-radius: 999px; height: 56px; padding: 0 26px; display: inline-flex; align-items: center; font-size: 16px; font-weight: 600">Obtén la guía gratuita</a>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid var(--line); padding: 64px 0 40px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<img src="assets/img/logo-blanco.png" alt="Leo Arévalo" style="height: 28px; width: auto; align-self: flex-start; filter: brightness(0)">
+<span style="font-size: 14px; line-height: 1.55; color: var(--ink2); max-width: 240px">Longevidad y salud preventiva basada en tus datos.</span>
+</div>
+<div class="ft-sitio" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; color: var(--ink2)">SITIO</span>
+<a class="navlink" href="#inicio">Inicio</a><a class="navlink" href="sobre-mi.html">Sobre mí</a><a class="navlink" href="servicios.html">Servicios</a><a class="navlink" href="https://outlierswellness.substack.com/">Blog</a><a class="navlink" href="#guia">Guía gratuita</a><a class="navlink" href="#primera-lectura">Agenda tu valoración</a><a class="navlink" href="#login">Login</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; color: var(--ink2)">CONTACTO</span>
+<a class="navlink" href="mailto:leo@outliers.university">leo@outliers.university</a><a class="navlink" href="https://wa.me/524425362605">WhatsApp +52 442 536 2605</a><a class="navlink" href="https://www.instagram.com/leo.outlier/">Instagram</a><a class="navlink" href="https://www.linkedin.com/in/leooutlier/">LinkedIn</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px; letter-spacing: .08em; color: var(--ink2)">LEGAL</span>
+<a class="navlink" href="terminos.html">Términos y condiciones</a><a class="navlink" href="privacidad.html">Aviso de privacidad</a>
+</div>
+</div>
+<div style="border-top: 1px solid var(--line); padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; line-height: 1.6; color: var(--ink2)">
+<span style="max-width: 720px">© 2026 Leo Arévalo. La información de este sitio es educativa y no sustituye la consulta médica.</span>
+<span style="font-family: 'Sora', Arial, sans-serif; font-size: 12px">Diseñada por un artista · Construida por un ingeniero</span>
+</div>
+</div>
+</footer>
+</div></script>
+<script src="assets/js/vue.global.prod.js"></script>
+<script src="assets/js/dc-shim.js"></script>
+<script>
+var INK = 'La ciencia te dice qué es cierto. La tecnología te permite medirlo. La biología explica cómo responde tu cuerpo. La innovación y la creatividad ayudan a diseñar soluciones que sí puedas sostener.';
+var KEY = { 'ciencia': 1, 'tecnología': 1, 'biología': 1, 'innovación': 1, 'creatividad': 1 };
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { ink: 0, step: 0, marker: 0, view: 'leo', guideEmail: '', guideSent: false, persona: 0, faq: -1, fs: 1, have: null, reasons: [], name: '', phone: '', sent: false, tried: false }; }
+  componentDidMount() {
+    var self = this;
+    (function () {
+      var r = document.getElementById('inicio');
+      if (!r) { return; }
+      function apply(d) { r.classList.toggle('dk', d); document.body.style.background = d ? '#0E0E11' : '#FFFFFF'; }
+      var d = false; try { d = localStorage.getItem('la-theme') === 'dark'; } catch (e) {}
+      apply(d);
+      self._onTheme = function (e) {
+        if (!e.target.closest || !e.target.closest('.theme-btn')) { return; }
+        d = !r.classList.contains('dk'); apply(d);
+        try { localStorage.setItem('la-theme', d ? 'dark' : 'light'); } catch (er) {}
+      };
+      document.addEventListener('click', self._onTheme);
+      self._onMnav = function (e) {
+        var hdr = document.querySelector('header'); if (!hdr || !e.target.closest) { return; }
+        var b = e.target.closest('.mnav-btn');
+        if (b) { var o = !hdr.classList.contains('mnav-open'); hdr.classList.toggle('mnav-open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); return; }
+        if (hdr.classList.contains('mnav-open') && (e.target.closest('.mnav-panel a') || !e.target.closest('header'))) { hdr.classList.remove('mnav-open'); }
+      };
+      document.addEventListener('click', self._onMnav);
+    })();
+    var root = document.getElementById('inicio');
+    if (root && 'IntersectionObserver' in window) {
+      root.classList.add('js');
+      this._io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); self._io.unobserve(e.target); } });
+      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+      setTimeout(function () { document.querySelectorAll('.rv').forEach(function (el) { self._io.observe(el); }); }, 60);
+    }
+    var raf = 0;
+    this._onScroll = function () {
+      if (raf) { return; }
+      raf = requestAnimationFrame(function () {
+        raf = 0;
+        var p = document.querySelector('.ink-p');
+        if (!p) { return; }
+        var r = p.getBoundingClientRect(), vh = window.innerHeight || 800;
+        var v = Math.max(0, Math.min(1, (vh * 0.85 - r.top) / (r.height + vh * 0.35)));
+        if (Math.abs(v - self.state.ink) > 0.008) { self.setState({ ink: v }); }
+      });
+    };
+    window.addEventListener('scroll', this._onScroll, true);
+    window.addEventListener('resize', this._onScroll);
+    setTimeout(this._onScroll, 120);
+  }
+  componentWillUnmount() {
+    if (this._io) { this._io.disconnect(); }
+    window.removeEventListener('scroll', this._onScroll, true);
+    window.removeEventListener('resize', this._onScroll);
+  }
+  renderVals() {
+    var S = this.state, self = this;
+    var words = INK.split(' ');
+    var n = words.length;
+    var ink = words.map(function (t, i) {
+      var on = (i + 0.5) / n <= S.ink * 1.08;
+      var key = KEY[t.replace(/[.,]/g, '')];
+      var st = 'transition:color .35s ease, opacity .35s ease;';
+      if (key && on) { st += 'color:#311CC6;font-weight:600'; }
+      else { st += 'color:' + (on ? 'var(--ink)' : 'var(--ink3)'); }
+      return { t: t, st: st };
+    });
+    var C = ['#311CC6', '#2A4FD6', '#17CEFF', '#FCDD00'];
+    var ST = [
+      ['Leer', 'Reunimos los estudios que ya tienes o que te solicito, valoramos tus antecedentes y conocemos tu contexto actual.', 'Tu mapa de marcadores en lenguaje claro y dónde estás parado hoy.'],
+      ['Diseñar', 'Convertimos esa lectura en un plan de acción nutricional, fitness y de hábitos, empezando por las dos o tres intervenciones con más impacto para ti.', 'Un plan personalizado que se adecua a tu estilo de vida.'],
+      ['Ejecutar', 'Implementamos juntos, ajustamos dependiendo del progreso y monitoreo tus avances.', 'Seguimiento 1:1 y ajustes basados en tu adherencia real.'],
+      ['Medir', 'Volvemos a medir en plazos definidos y sumamos datos a tu historial de salud preventiva. El avance se ve en tus números.', 'Tu nueva medición, comparada contra tu línea base.']
+    ];
+    var cs = S.step || 0;
+    var POS = [[50, 12.8], [87.2, 50], [50, 87.2], [12.8, 50]];
+    var steps = ST.map(function (s, i) {
+      var on = cs === i, done = i <= cs;
+      return { num: '0' + (i + 1), name: s[0], on: on,
+        pick: function () { self.setState({ step: i }); },
+        node: "position:absolute;left:calc(" + POS[i][0] + "% - 46px);top:calc(" + POS[i][1] + "% - 46px);width:92px;height:92px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:'Sora',Arial,sans-serif;transition:transform .45s cubic-bezier(.2,.7,.2,1),background-color .35s ease,color .35s ease,box-shadow .35s ease;border:0;background:" + (on ? '#311CC6' : 'var(--surface)') + ";color:" + (on ? '#FFFFFF' : (done ? '#311CC6' : 'var(--ink)')) + ";transform:scale(" + (on ? '1.14' : '1') + ");box-shadow:" + (on ? '0 0 0 6px rgba(49,28,198,.25), 0 20px 40px -16px rgba(23,23,23,.5)' : '0 0 0 1px rgba(23,23,23,.06), 0 16px 32px -18px rgba(23,23,23,.35)'),
+        bar: 'flex:1;height:4px;border-radius:999px;transition:background-color .4s ease;background:' + (done ? C[i] : 'var(--soft2)') };
+    });
+    var cur = { num: '0' + (cs + 1), name: ST[cs][0], long: ST[cs][1], gets: ST[cs][2] };
+    var arc = 'transition:stroke-dashoffset .8s cubic-bezier(.2,.7,.2,1);stroke-dashoffset:' + (100 - 25 * (cs + 1));
+    var leo = S.view === 'leo';
+    var MK = [
+      { raw: 'GLUCOSA EN AYUNO', plain: 'Azúcar en ayunas', short: 'azúcar en ayunas', val: '104', unit: 'mg/dL', ref: '70 – 90', refLab: '70 – 99', flag: 'H', v: 104, min: 60, max: 130, lo: 70, hi: 90,
+        text: 'Tu azúcar en ayunas está un poco arriba del rango. No es diabetes: es la zona donde los hábitos todavía mueven el número con más facilidad. Tu glucosa ha dejado de estar en un rango óptimo; hay que revisar tus niveles de insulina y observar tu estilo de vida para identificar por qué se mantiene fuera de rango óptimo.',
+        related: ['Hemoglobina glicosilada (HbA1c)', 'Insulina basal', 'Triglicéridos', 'HOMA-IR'] },
+      { raw: 'HEMOGLOBINA GLUCOSILADA', plain: 'Tu azúcar promedio de 3 meses', short: 'hemoglobina glucosilada', val: '5.8', unit: '%', ref: '4.6 – 5.2', refLab: '4.0 – 5.6', flag: 'H', v: 5.8, min: 4, max: 7, lo: 4.6, hi: 5.2,
+        text: 'Es como el promedio de tu azúcar de los últimos tres meses. Entre 5.7 y 6.4 se considera prediabetes: una señal temprana, no un diagnóstico.',
+        related: ['Glucosa e insulina (HOMA-IR)', 'Fructosamina', 'Vitamina B12 y folato'] },
+      { raw: 'TRIGLICÉRIDOS', plain: 'Grasa que circula en tu sangre', short: 'nivel de triglicéridos', val: '168', unit: 'mg/dL', ref: '45 – 75', refLab: '< 150', flag: 'H', v: 168, min: 30, max: 200, lo: 45, hi: 75,
+        text: 'Es el tipo de grasa más común en tu cuerpo. Funciona como una reserva de energía: cuando comes más de lo que tu cuerpo necesita, el exceso de comida (sobre todo azúcares y harinas) se convierte en triglicéridos y se guarda en las células de grasa para usarse después.',
+        related: ['Índice TyG', 'Insulina en ayunas / HOMA-IR'] },
+      { raw: 'ÍNDICE HOMA-IR', plain: 'Cuánta insulina necesitas', short: 'índice HOMA-IR', val: '2.9', unit: '', ref: '< 1', refLab: '< 2.5', flag: 'H', v: 2.9, min: 0, max: 4, lo: 0, hi: 1,
+        text: 'Tu cuerpo está necesitando más insulina de lo normal para manejar la misma cantidad de azúcar. Es una señal temprana, no un diagnóstico.',
+        related: ['Índice TyG', 'Circunferencia de cintura'] },
+      { raw: 'COLESTEROL HDL', plain: 'Colesterol “bueno”', short: 'colesterol HDL', val: '38', unit: 'mg/dL', ref: '65 – 90', refLab: '> 40', flag: 'L', v: 38, min: 20, max: 100, lo: 65, hi: 90,
+        text: 'Es la parte del colesterol que ayuda a retirar grasa de tus arterias. Suele moverse con la actividad física, el peso y el tabaco.',
+        related: ['Índice TG/HDL', 'Índice LDL/HDL'] },
+      { raw: 'PROTEÍNA C REACTIVA US', plain: 'Inflamación de fondo', short: 'proteína C reactiva', val: '3.4', unit: 'mg/L', ref: '< 0.5', refLab: '< 3.0', flag: 'H', v: 3.4, min: 0, max: 5, lo: 0, hi: 0.5,
+        text: 'Mide inflamación de bajo grado. Puede subir por una gripa o un entrenamiento fuerte, así que se interpreta con contexto y se repite.',
+        related: ['Velocidad de sedimentación globular (VSG)', 'Ratio hsCRP / albúmina'] }
+    ];
+    var mi = S.marker || 0;
+    var markers = MK.map(function (m, i) {
+      var on = mi === i;
+      return { raw: m.raw, plain: m.plain, val: m.val, unit: m.unit, ref: m.ref, refLab: m.refLab, flag: m.flag, on: on,
+        flagText: m.flag === 'H' ? 'Arriba del óptimo' : 'Abajo del óptimo',
+        flagSt: "align-self:flex-start;font-family:'Sora',Arial,sans-serif;font-size:11px;font-weight:600;border-radius:999px;padding:4px 10px;background:#FDEBE3;color:#B23A08",
+        pick: function () { self.setState({ marker: i }); },
+        rawRow: "display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr) minmax(0,1.2fr) 28px;gap:8px;width:100%;min-height:44px;align-items:center;border:0;border-top:1px dashed #C9CBC6;padding:8px 6px;font-family:'Courier New',monospace;font-size:13px;color:#2B2B2B;cursor:pointer;background:" + (on ? '#FFF6B8' : 'transparent'),
+        card: "display:flex;flex-direction:column;gap:8px;text-align:left;width:100%;padding:18px;border-radius:20px;color:var(--ink);font-family:Arial,sans-serif;background:var(--surface);transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease;border:" + (on ? '2px solid #311CC6' : '1px solid var(--line)') + ';box-shadow:' + (on ? '0 20px 40px -28px rgba(49,28,198,.6)' : 'none') + ';transform:translateY(' + (on ? '-3px' : '0') + ')' };
+    });
+    var m = MK[mi], span = m.max - m.min;
+    var pos = Math.max(2, Math.min(98, (m.v - m.min) / span * 100));
+    var sel = { shortUp: m.short.toUpperCase(), val: m.val, unit: m.unit, ref: m.ref, refLab: m.refLab, text: m.text, related: m.related,
+      zone: 'position:absolute;top:0;bottom:0;border-radius:999px;background:linear-gradient(90deg,#311CC6,#17CEFF);transition:all .5s cubic-bezier(.2,.7,.2,1);left:' + ((m.lo - m.min) / span * 100) + '%;width:' + ((m.hi - m.lo) / span * 100) + '%',
+      dot: 'position:absolute;top:-6px;width:22px;height:22px;border-radius:50%;background:#ED4B0C;border:4px solid #FFFFFF;box-shadow:0 2px 8px rgba(0,0,0,.3);transition:left .5s cubic-bezier(.2,.7,.2,1);left:calc(' + pos + '% - 11px)' };
+    function pill(on) { return 'border:0;border-radius:999px;min-height:44px;padding:0 18px;font-size:14px;font-weight:600;transition:background-color .25s ease,color .25s ease;background:' + (on ? 'var(--ink)' : 'transparent') + ';color:' + (on ? 'var(--surface)' : 'var(--ink2)'); }
+    var days = [1,2,3,4,5,6,7,8].map(function (n) { return { n: 'D' + n, st: "aspect-ratio:1/1;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:'Sora',Arial,sans-serif;font-size:12px;" + (n <= 3 ? 'background:linear-gradient(135deg,#311CC6,#17CEFF);color:#FFFFFF' : 'background:var(--soft);color:var(--ink2)') }; });
+    var PE = [
+      { tab: 'Mis estudios salieron “en el límite”', age: '30 A 45 AÑOS · PROFESIONISTA O EMPRENDEDOR', voice: 'Me hago el check-up cada año. Me dicen que estoy en el límite y que me cuide. Nadie me dice cómo.', desc: 'Entrenas cuando puedes y consumes contenido de salud, pero tus resultados se quedan en el cajón. Cada año que pasa sin plan sube la probabilidad de un diagnóstico crónico.', kpis: ['Metabolismo glucémico', 'Perfil de lípidos', 'Composición corporal', 'Función mitocondrial', 'Sueño', 'Función cognitiva'] },
+      { tab: 'Mi papá o mi mamá enfermó', age: '35 A 55 AÑOS · CON HISTORIA FAMILIAR', voice: 'Vi de cerca lo que cuesta una enfermedad detectada tarde. No quiero repetirlo.', desc: 'Recibes información contradictoria y no sabes cuánto pesa tu genética frente a tus hábitos. Leemos tus marcadores de riesgo y tus pruebas genéticas, si ya te las hiciste, junto con lo que haces cada día.', kpis: ['Marcadores de riesgo', 'Presión arterial', 'Riesgo cardiovascular', 'Metabolismo glucémico', 'Perfil de lípidos', 'Inflamación', 'Genética'] },
+      { tab: 'Quiero seguir siendo independiente', age: '55 A 70 AÑOS · ACTIVO O RECIÉN RETIRADO', voice: 'No quiero depender de mis hijos. Quiero seguir haciendo mis cosas solo.', desc: 'Los programas de gimnasio no están pensados para tu edad y las clínicas te parecen caras o agresivas. Trabajamos fuerza, movilidad, equilibrio y nutrición a tu ritmo.', kpis: ['Fuerza', 'Movilidad', 'Equilibrio', 'Masa ósea y muscular', 'Riesgo cardiovascular', 'Salud digestiva', 'Autonomía', 'Metabolismo glucémico', 'Perfil de lípidos'] },
+      { tab: 'Quiero optimizar mi rendimiento físico y cognitivo', age: '25 A 55 AÑOS · ALTO DESEMPEÑO', voice: 'Entreno, trabajo duro y exijo mucho de mi cuerpo y de mi mente. Sé que puedo rendir más, pero no sé qué me está frenando.', desc: 'Tienes disciplina y metas claras, pero hay días en que la energía, la concentración o la recuperación no están a la altura de lo que te exiges. No quieres más rutinas genéricas: quieres saber qué dicen tus datos. Leemos tus biomarcadores, tu sueño y tu carga de entrenamiento para encontrar qué te limita, y ajustamos con evidencia para que rindas mejor dentro y fuera del gimnasio.', kpis: ['VO₂ máx', 'Composición corporal', 'Recuperación y VFC', 'Sueño', 'Función cognitiva', 'Metabolismo glucémico', 'Inflamación'] }
+    ];
+    function chipBtn(on) { return 'border-radius:999px;min-height:44px;padding:10px 18px;font-size:14px;font-weight:500;transition:all .25s ease;border:' + (on ? '1px solid var(--ink)' : '1px solid var(--line)') + ';background:' + (on ? 'var(--ink)' : 'var(--surface)') + ';color:' + (on ? 'var(--surface)' : 'var(--ink)'); }
+    var personas = PE.map(function (p, i) { return { tab: p.tab, on: S.persona === i, btn: chipBtn(S.persona === i), pick: function () { self.setState({ persona: i }); } }; });
+    var HO = [['yes', 'Sí, del último año', 'Check-up, química sanguínea, perfil de lípidos…'], ['old', 'Tengo, pero son viejos', 'De hace más de un año.'], ['no', 'No tengo estudios', 'No te preocupes, yo te indico cuáles realizar.']];
+    var have = HO.map(function (h) { var on = S.have === h[0]; return { t: h[1], d: h[2], on: on, pick: function () { self.setState({ have: h[0] }); }, btn: 'display:flex;flex-direction:column;gap:4px;text-align:left;padding:16px 18px;border-radius:18px;color:var(--ink);transition:all .25s ease;background:' + (on ? 'var(--tint)' : 'var(--surface)') + ';border:' + (on ? '2px solid #311CC6' : '1px solid var(--line)') }; });
+    var RS = ['Recuperar la salud', 'Mejorar rendimiento físico', 'Optimizar cognición', 'Energía y sueño', 'Quiero fuerza y autonomía', 'Tengo historia familiar', 'Mis estudios salieron en el límite', 'Otra cosa'];
+    var reasons = RS.map(function (r) { var on = S.reasons.indexOf(r) >= 0; return { t: r, on: on, btn: chipBtn(on), pick: function () { var c = self.state.reasons.slice(), ix = c.indexOf(r); if (ix >= 0) { c.splice(ix, 1); } else { c.push(r); } self.setState({ reasons: c }); } }; });
+    var FQ = [
+      { q: '¿Eres médico?', pre: ['No soy médico. Vengo de la ingeniería y me he especializado en la integración de sistemas. En los últimos 12 años me he dedicado a estudiar fisiología humana, metabolismo, fisiología deportiva y biogerontología. Mi trabajo es ayudarte a entender tus datos, integrar la información y convertirla en un plan preventivo que puedas sostener.'] },
+      { q: '¿Trabajas junto con mi médico o lo sustituyes?', pre: ['Nunca lo sustituyo. Si tienes un médico de cabecera o un especialista, lo ideal es que sigas con él; puedo compartirle, con tu autorización, los hallazgos y el plan para que todos vayan en la misma dirección. Y si en tus datos aparece algo que requiera atención médica, serás el primero en saberlo y te recomendaré con quién acudir.'] },
+      { q: '¿Necesito llevar estudios previos o me dices cuáles hacerme?', pre: ['No necesitas nada para empezar. Si tienes estudios de los últimos 3 meses, tráelos, porque nos ayudan a avanzar más rápido. Si no, en la sesión te diré exactamente qué estudios hacerte y dónde, para no gastar en pruebas que no necesitas.'] },
+      { q: '¿Qué pasa en la sesión de valoración y cuánto dura?', pre: ['Es una conversación de 30 minutos para entender tu punto de partida real: tu historia de salud, tus antecedentes familiares, tus hábitos, tus objetivos y, si los tienes, tus estudios recientes.', 'Al final sabrás cuáles son tus principales áreas de oportunidad, qué información nos haría falta medir y qué camino te recomiendo. No sales con un diagnóstico, sales con claridad.'] },
+      { q: '¿Para quién es y para quién no es este servicio?', pre: ['Es para ti si quieres anticiparte en lugar de esperar a enfermarte, y si:'], list: ['Llevas tiempo brincando de especialista en especialista y nadie se pone de acuerdo. Aquí conectamos todas las piezas en un solo plan.', 'Tus estudios salen “normales”, pero no te sientes al 100%.', 'Tienes antecedentes familiares que te preocupan.', 'Quieres llegar a una edad avanzada con un cuerpo funcional, fuerte e independiente.', 'Quieres optimizar tu cuerpo para mejorar tu calidad de vida y rendir mejor física y mentalmente, con un plan basado en tus propios datos.', 'Deseas aprender y tener un sistema preventivo para el largo plazo.'], post: ['No es para ti si buscas una solución rápida o milagrosa, si necesitas el diagnóstico o tratamiento de una enfermedad aguda (para eso, tu médico es el indicado) o si estás en una emergencia. En ese caso, acude de inmediato a un servicio de urgencias.'] },
+      { q: 'Tomo medicamentos, ¿puedo entrar?', pre: ['Sí, siempre coordinado con tu médico. Nunca modifico ni suspendo un medicamento: cualquier cambio lo decide él con tus nuevos resultados.'] },
+      { q: '¿Trabajas con pruebas genéticas?', pre: ['Sí. Si ya te hiciste una, la leemos junto con tus estudios clínicos y tus hábitos. La genética es parte del manual, no la última palabra.'] },
+      { q: '¿Cuánto dura el programa?', pre: ['El seguimiento se mantiene mensualmente, pero se sugiere trabajar en bloques de 3 meses. Al cierre de cada bloque volvemos a medir y decides si sigues con los mismos objetivos o hacemos ajustes.'] }
+    ];
+    var faqs = FQ.map(function (f, i) { var open = S.faq === i; return { q: f.q, pre: f.pre || [], list: f.list || [], hasList: !!f.list, post: f.post || [], open: open,
+      icStyle: 'flex:none;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .35s cubic-bezier(.2,.7,.2,1),background-color .2s ease,color .2s ease;background:' + (open ? 'var(--ink)' : 'var(--soft2)') + ';color:' + (open ? 'var(--surface)' : 'var(--ink)') + ';transform:rotate(' + (open ? '45deg' : '0deg') + ')',
+      toggle: function () { self.setState({ faq: self.state.faq === i ? -1 : i }); } }; });
+    var fs = S.fs, first = (S.name || '').trim().split(' ')[0];
+    var badName = !(S.name || '').trim(), badPhone = (S.phone || '').replace(/\D/g, '').length < 10;
+    function inSt(bad) { return 'height:50px;border-radius:14px;padding:0 16px;font-size:16px;font-family:inherit;border:' + (bad ? '2px solid #ED4B0C' : '1px solid var(--line)'); }
+    var form = {
+      guideEmail: S.guideEmail, guideSent: S.guideSent, guideNotSent: !S.guideSent, days: days,
+      setGuideEmail: function (e) { self.setState({ guideEmail: e.target.value }); },
+      sendGuide: function () { if ((self.state.guideEmail || '').indexOf('@') > 0) { self.setState({ guideSent: true }); } },
+      personas: personas, per: PE[S.persona], have: have, reasons: reasons, faqs: faqs,
+      fs: fs, fs1: fs === 1, fs2: fs === 2, fs3: fs === 3, canBack: fs > 1, nextLabel: fs === 3 ? 'Enviar solicitud' : 'Siguiente',
+      progress: 'height:4px;border-radius:999px;background:linear-gradient(90deg,#311CC6,#17CEFF);transition:width .5s cubic-bezier(.2,.7,.2,1);width:' + Math.round(fs / 3 * 100) + '%',
+      back: function () { self.setState({ fs: Math.max(1, self.state.fs - 1) }); },
+      next: function () { if (self.state.fs < 3) { self.setState({ fs: self.state.fs + 1 }); return; } var st = self.state; if (!(st.name || '').trim() || (st.phone || '').replace(/\D/g, '').length < 10) { self.setState({ tried: true }); return; } self.setState({ sent: true }); },
+      name: S.name, phone: S.phone,
+      setName: function (e) { self.setState({ name: e.target.value }); },
+      setPhone: function (e) { self.setState({ phone: e.target.value }); },
+      nameErr: S.tried && badName, phoneErr: S.tried && badPhone,
+      nameStyle: inSt(S.tried && badName), phoneStyle: inSt(S.tried && badPhone),
+      sent: S.sent, notSent: !S.sent, greet: first ? ', ' + first : ''
+    };
+    var out = {
+      ink: ink, steps: steps, cur: cur, arc: arc, markers: markers,
+      isRaw: !leo, isLeo: leo, rawPill: pill(!leo), leoPill: pill(leo),
+      showRaw: function () { self.setState({ view: 'raw' }); },
+      showLeo: function () { self.setState({ view: 'leo' }); },
+      sel: sel
+    };
+    for (var k in form) { out[k] = form[k]; }
+    return out;
+  }
+}
+DC.mount(Component, '#app', '#tpl');
+</script>
+</body>
+</html>
